@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.venv/
+venv/
+.env
+*.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# Project outputs
+models/
+outputs/
+reports/
+artifacts/
+
+# Data (keep small samples only in subfolders)
+data/
+!bus_delay_prediction/data/
+!weather_recommendation/data/
